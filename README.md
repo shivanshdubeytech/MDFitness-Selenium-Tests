@@ -1,10 +1,14 @@
-# MD Fitness — Selenium & TestNG Automation
+<p align="center">
+  <img src="docs/assets/hero-banner.svg" alt="MD Fitness Selenium and TestNG Automation Banner" width="100%"/>
+</p>
 
-![Java](https://img.shields.io/badge/Java-21-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Selenium](https://img.shields.io/badge/Selenium-4.33.0-43B02A?style=flat-square&logo=selenium&logoColor=white)
-![TestNG](https://img.shields.io/badge/TestNG-7.10.2-FF6C37?style=flat-square)
-![Maven](https://img.shields.io/badge/Maven-3.8%2B-C71A36?style=flat-square&logo=apachemaven&logoColor=white)
-![Tests](https://img.shields.io/badge/Tests-8%2F8%20Passing-16A34A?style=flat-square)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java-21-007396?style=flat-square&logo=openjdk&logoColor=white" alt="Java 21"/>
+  <img src="https://img.shields.io/badge/Selenium-4.33.0-43B02A?style=flat-square&logo=selenium&logoColor=white" alt="Selenium 4.33.0"/>
+  <img src="https://img.shields.io/badge/TestNG-7.10.2-FF6C37?style=flat-square" alt="TestNG 7.10.2"/>
+  <img src="https://img.shields.io/badge/Maven-3.8%2B-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Apache Maven"/>
+  <img src="https://img.shields.io/badge/Tests-8%2F8%20Passing-16A34A?style=flat-square" alt="Tests Passing"/>
+</p>
 
 A clean, beginner-friendly **Java + Maven + Selenium WebDriver + TestNG** automation project testing the **MD Fitness** web application. Built using the **Page Object Model (POM)** pattern to keep code structured, simple, and easy to understand.
 
@@ -32,7 +36,11 @@ A clean, beginner-friendly **Java + Maven + Selenium WebDriver + TestNG** automa
 
 ---
 
-## Project Structure
+## Architecture & Project Structure
+
+<p align="center">
+  <img src="docs/assets/pom-flow.svg" alt="Page Object Model Execution Flow" width="100%"/>
+</p>
 
 ```text
 MDFitness/

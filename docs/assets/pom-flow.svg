@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 120" width="100%" role="img" aria-label="Page Object Model execution flow diagram">
+  <defs>
+    <style>
+      .box { fill: #0f172a; stroke: #3b82f6; stroke-width: 1.5; rx: 10; }
+      .box-accent { fill: #1d4ed8; stroke: #60a5fa; stroke-width: 1.5; rx: 10; }
+      .label { font: 700 12.5px "Segoe UI", Arial, sans-serif; fill: #f8fafc; text-anchor: middle; }
+      .sub { font: 500 10.5px "Segoe UI", Arial, sans-serif; fill: #cbd5e1; text-anchor: middle; }
+      .line { stroke: #64748b; stroke-width: 2; stroke-dasharray: 5 5; animation: dash 1.2s linear infinite; }
+      @keyframes dash {
+        to { stroke-dashoffset: -10; }
+      }
+      @keyframes pulseNode {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.72; }
+      }
+      .glow-dot { fill: #38bdf8; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="920" height="120" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+
+  <!-- Animated dashed connectors -->
+  <line class="line" x1="154" y1="60" x2="196" y2="60"/>
+  <line class="line" x1="346" y1="60" x2="388" y2="60"/>
+  <line class="line" x1="538" y1="60" x2="580" y2="60"/>
+  <line class="line" x1="730" y1="60" x2="772" y2="60"/>
+
+  <!-- Traveling pulse dots across each connector -->
+  <circle class="glow-dot" cy="60" r="3.5">
+    <animate attributeName="cx" values="154;196" dur="1.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="glow-dot" cy="60" r="3.5">
+    <animate attributeName="cx" values="346;388" dur="1.2s" begin="0.3s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="glow-dot" cy="60" r="3.5">
+    <animate attributeName="cx" values="538;580" dur="1.2s" begin="0.6s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="glow-dot" cy="60" r="3.5">
+    <animate attributeName="cx" values="730;772" dur="1.2s" begin="0.9s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Node 1 -->
+  <g transform="translate(14, 24)">
+    <rect class="box-accent" width="140" height="72" rx="10"/>
+    <text class="label" x="70" y="33">testng.xml</text>
+    <text class="sub" x="70" y="52">Suite Runner</text>
+  </g>
+
+  <!-- Node 2 -->
+  <g transform="translate(196, 24)">
+    <rect class="box" width="150" height="72" rx="10"/>
+    <text class="label" x="75" y="33">Test Classes</text>
+    <text class="sub" x="75" y="52">5 TestNG Classes (8)</text>
+  </g>
+
+  <!-- Node 3 -->
+  <g transform="translate(388, 24)">
+    <rect class="box" width="150" height="72" rx="10"/>
+    <text class="label" x="75" y="33">BaseTest</text>
+    <text class="sub" x="75" y="52">Setup, Timeouts, Sleep</text>
+  </g>
+
+  <!-- Node 4 -->
+  <g transform="translate(580, 24)">
+    <rect class="box" width="150" height="72" rx="10"/>
+    <text class="label" x="75" y="33">Page Objects</text>
+    <text class="sub" x="75" y="52">Home, Calc, Contact</text>
+  </g>
+
+  <!-- Node 5 -->
+  <g transform="translate(772, 24)">
+    <rect class="box-accent" width="134" height="72" rx="10"/>
+    <text class="label" x="67" y="33">ChromeDriver</text>
+    <text class="sub" x="67" y="52">Live Site + Fixture</text>
+  </g>
+</svg>

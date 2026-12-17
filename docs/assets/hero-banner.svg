@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="100%" role="img" aria-label="MD Fitness Selenium and TestNG Automation">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="55%" stop-color="#0f2557"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#bae6fd" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#60a5fa" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="960" height="220" rx="16"/>
+    </clipPath>
+    <style>
+      .kicker { font: 700 12px "Segoe UI", Arial, sans-serif; letter-spacing: 2.2px; fill: #93c5fd; }
+      .title { font: 800 32px "Segoe UI", Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 500 14.5px "Segoe UI", Arial, sans-serif; fill: #cbd5e1; }
+      .pill-text { font: 700 12px "Segoe UI", Arial, sans-serif; fill: #dcfce7; }
+      .chip-text { font: 600 11.5px "Segoe UI", Arial, sans-serif; fill: #e2e8f0; }
+      .fade-in { animation: fadeUp 0.9s ease-out both; }
+      .fade-in-2 { animation: fadeUp 0.9s ease-out 0.25s both; }
+      .fade-in-3 { animation: fadeUp 0.9s ease-out 0.45s both; }
+      @keyframes fadeUp {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes floatOrb {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-24px, 14px); }
+      }
+      @keyframes sweep {
+        0% { transform: translateX(-320px); }
+        100% { transform: translateX(1020px); }
+      }
+      .orb1 { animation: floatOrb 7s ease-in-out infinite; }
+      .orb2 { animation: floatOrb 9s ease-in-out infinite reverse; }
+      .dot { animation: pulseDot 1.8s ease-in-out infinite; }
+      .shimmer { animation: sweep 5.5s linear infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect x="0" y="0" width="960" height="220" fill="url(#bg)"/>
+
+    <!-- Subtle animated ambient glows -->
+    <circle class="orb1" cx="840" cy="40" r="150" fill="url(#glow1)"/>
+    <circle class="orb2" cx="120" cy="200" r="165" fill="url(#glow2)"/>
+
+    <!-- Subtle grid dots -->
+    <g fill="#ffffff" opacity="0.06">
+      <circle cx="700" cy="40" r="2"/><circle cx="730" cy="40" r="2"/><circle cx="760" cy="40" r="2"/><circle cx="790" cy="40" r="2"/><circle cx="820" cy="40" r="2"/><circle cx="850" cy="40" r="2"/><circle cx="880" cy="40" r="2"/><circle cx="910" cy="40" r="2"/>
+      <circle cx="700" cy="70" r="2"/><circle cx="730" cy="70" r="2"/><circle cx="760" cy="70" r="2"/><circle cx="790" cy="70" r="2"/><circle cx="820" cy="70" r="2"/><circle cx="850" cy="70" r="2"/><circle cx="880" cy="70" r="2"/><circle cx="910" cy="70" r="2"/>
+      <circle cx="700" cy="100" r="2"/><circle cx="730" cy="100" r="2"/><circle cx="760" cy="100" r="2"/><circle cx="790" cy="100" r="2"/><circle cx="820" cy="100" r="2"/><circle cx="850" cy="100" r="2"/><circle cx="880" cy="100" r="2"/><circle cx="910" cy="100" r="2"/>
+    </g>
+
+    <!-- Bottom animated accent shimmer bar -->
+    <rect x="0" y="216" width="960" height="4" fill="#1e3a8a"/>
+    <rect class="shimmer" x="0" y="216" width="260" height="4" fill="url(#shine)"/>
+
+    <!-- Status pill -->
+    <g transform="translate(778, 34)">
+      <rect width="140" height="30" rx="15" fill="#14532d" fill-opacity="0.72" stroke="#4ade80" stroke-opacity="0.55"/>
+      <circle class="dot" cx="18" cy="15" r="4.5" fill="#4ade80">
+        <animate attributeName="r" values="4;6;4" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text class="pill-text" x="31" y="19.5">8 / 8 PASSING</text>
+    </g>
+
+    <!-- Main copy -->
+    <text class="kicker fade-in" x="44" y="54">AUTOMATED WEB UI TESTING &bull; POM FRAMEWORK</text>
+    <text class="title fade-in" x="44" y="98">MD Fitness &mdash; Selenium &amp; TestNG</text>
+    <text class="sub fade-in-2" x="44" y="130">Text &bull; Button &bull; Checkbox &bull; Click &bull; Keys &bull; Navigation &bull; Manage &bull; Window</text>
+
+    <!-- Stack chips -->
+    <g class="fade-in-3" transform="translate(44, 156)">
+      <rect x="0" y="0" width="84" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text class="chip-text" x="42" y="18" text-anchor="middle">Java 21</text>
+
+      <rect x="96" y="0" width="126" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text class="chip-text" x="159" y="18" text-anchor="middle">Selenium 4.33.0</text>
+
+      <rect x="234" y="0" width="122" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text class="chip-text" x="295" y="18" text-anchor="middle">TestNG 7.10.2</text>
+
+      <rect x="368" y="0" width="116" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text class="chip-text" x="426" y="18" text-anchor="middle">Apache Maven</text>
+
+      <rect x="496" y="0" width="126" height="28" rx="14" fill="#ffffff" fill-opacity="0.12" stroke="#ffffff" stroke-opacity="0.22"/>
+      <text class="chip-text" x="559" y="18" text-anchor="middle">Shivansh Dubey</text>
+    </g>
+  </g>
+</svg>
