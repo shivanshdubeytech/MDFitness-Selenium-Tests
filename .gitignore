@@ -1,0 +1,19 @@
+# Maven build output
+target/
+test-output/
+
+# IDE metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Local reference document (not part of this project)
+Ecommerce_Project_Documentation_Shivansh_Dubey.pdf

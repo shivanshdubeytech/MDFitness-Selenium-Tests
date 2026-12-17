@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MD Fitness - Checkbox Test Fixture</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            padding: 24px;
+        }
+        .card {
+            max-width: 460px;
+            background: #1e293b;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        label {
+            display: block;
+            margin: 10px 0;
+            cursor: pointer;
+        }
+        #summary {
+            margin-top: 14px;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h2>MD Fitness Add-On Preferences</h2>
+        <p>Local test page used to demonstrate real Selenium checkbox interactions.</p>
+
+        <label>
+            <input type="checkbox" id="chkPersonalTraining" value="Personal Training">
+            Personal Training Sessions
+        </label>
+        <label>
+            <input type="checkbox" id="chkSteamAccess" value="Steam Access" checked>
+            Steam &amp; Recovery Suite
+        </label>
+        <label>
+            <input type="checkbox" id="chkDietPlan" value="Diet Plan">
+            Custom Diet Plan
+        </label>
+        <label>
+            <input type="checkbox" id="chkDisabledOption" value="Locker VIP" disabled>
+            VIP Locker (Currently Unavailable)
+        </label>
+
+        <div id="summary">Selected: Steam Access</div>
+    </div>
+
+    <script>
+        const checkboxes = Array.from(document.querySelectorAll('input[type="checkbox"]'));
+        const summary = document.getElementById('summary');
+
+        function updateSummary() {
+            const selected = checkboxes
+                .filter(cb => cb.checked)
+                .map(cb => cb.value);
+            summary.textContent = selected.length > 0
+                ? 'Selected: ' + selected.join(', ')
+                : 'Selected: None';
+        }
+
+        checkboxes.forEach(cb => cb.addEventListener('change', updateSummary));
+    </script>
+</body>
+</html>

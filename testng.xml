@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="MD Fitness Selenium TestNG Suite" verbose="1">
+    <test name="Core Selenium Controls and Browser Operations">
+        <classes>
+            <class name="com.mdfitness.tests.TextAndButtonTest"/>
+            <class name="com.mdfitness.tests.CheckboxAndRadioTest"/>
+            <class name="com.mdfitness.tests.ClickAndKeysTest"/>
+            <class name="com.mdfitness.tests.NavigationTest"/>
+            <class name="com.mdfitness.tests.ManageAndWindowTest"/>
+        </classes>
+    </test>
+</suite>
